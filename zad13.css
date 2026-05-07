@@ -1,0 +1,22 @@
+body {
+    background-color: silver;
+    font-size: 16mm; /* 10 + K = 16 */
+}
+
+/* wszystkie znaczniki p */
+p {
+    color: fuchsia;
+    font-size: 23mm; /* 10 + W = 23 */
+}
+
+.smile {
+    color: fuchsia;
+    font-size: 20px;
+}
+
+.sad {
+    color: gray;
+    font-size: 20px;
+}
+
+/* Wojciechowski Z13 html */

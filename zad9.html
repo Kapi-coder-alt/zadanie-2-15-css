@@ -1,0 +1,82 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Wojciechowski Z9_html</title>
+<style>
+body { font-family: Arial; }
+</style>
+</head>
+
+<body>
+
+<h1>Styl zewnętrzny</h1>
+
+<ol>
+
+<li>Składnia teoretyczna</li>
+<table border="1">
+<tr><td>
+&lt;link rel="stylesheet" type="text/css" href="style.css"&gt;
+</td></tr>
+</table>
+
+<li>Gdzie jest wstawiany i ile razy może wystąpić?</li>
+<p>
+Styl zewnętrzny wstawiany jest w sekcji &lt;head&gt; dokumentu HTML przy użyciu znacznika 
+&lt;link&gt;. Może on występować wielokrotnie, co oznacza, że do jednego dokumentu można 
+dołączyć wiele arkuszy CSS.
+</p>
+
+<li>Najprostsza forma</li>
+<table border="1">
+<tr><td>
+&lt;link href="style.css" rel="stylesheet"&gt;
+</td></tr>
+</table>
+
+<li>Ile arkuszy można dołączyć i jaka zasada obowiązuje?</li>
+<p>
+Do jednego dokumentu HTML można dołączyć dowolną liczbę arkuszy stylów. 
+Należy jednak pamiętać o zasadzie kolejności — style dołączone później mają wyższy 
+priorytet i mogą nadpisywać wcześniejsze.
+</p>
+
+<li>Co się dzieje w przypadku konfliktów?</li>
+<p>
+W przypadku konfliktów (czyli gdy te same właściwości są zdefiniowane w różnych arkuszach), 
+pierwszeństwo ma styl o wyższym priorytecie, czyli najczęściej ten, który został 
+załadowany jako ostatni lub ma bardziej szczegółowy selektor.
+</p>
+
+<li>Tworzenie w edytorze tekstu</li>
+<p>
+Pliki CSS można tworzyć w zwykłym edytorze tekstu (np. Notatnik), zapisując plik 
+z rozszerzeniem .css.
+</p>
+
+<li>Specjalne edytory CSS</li>
+<p>
+Można również korzystać ze specjalnych edytorów CSS, które oferują podpowiedzi, 
+kolorowanie składni oraz ułatwiają pisanie kodu.
+</p>
+
+<li>Rozszerzenie pliku</li>
+<p>.css</p>
+
+<li>Zalety</li>
+<ul>
+<li>Możliwość zmiany wyglądu wielu stron poprzez edycję jednego pliku</li>
+<li>Oddzielenie struktury HTML od prezentacji (czytelniejszy kod)</li>
+</ul>
+
+<li>Uwagi</li>
+<p>
+CSS jest językiem wrażliwym na błędy składniowe i nie wyświetla komunikatów o błędach, 
+dlatego należy dokładnie sprawdzać poprawność kodu.
+</p>
+
+</ol>
+
+<!-- Wojciechowski Z9_html -->
+</body>
+</html>
